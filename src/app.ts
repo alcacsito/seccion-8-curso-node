@@ -1,5 +1,5 @@
+import { envs } from "./config/plugins/plugin.env";
 import { Server } from "./presentation/server";
-
 
 (async() => {
 
@@ -9,5 +9,6 @@ import { Server } from "./presentation/server";
 
 
 function main(){ 
-    Server.start();
+   // Server.start();
+   //console.log(envs.PORT, envs.MAILER_EMAIL, envs.MAILER_SECRET_KEY);
 }
